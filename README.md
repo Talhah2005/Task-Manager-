@@ -1,16 +1,14 @@
 # EduTrack 🎓
 
-EduTrack is a modern student management system built using React and Firebase. It allows admins to manage student records, including adding, editing, deleting, and tracking student attendance securely and efficiently.
 
 ---
 
 ## 🚀 Features
 
 - 🔐 Firebase Authentication (Sign Up / Login / Logout)
-- 📋 Add / Edit / Delete Students
-- 📊 Real-time student list display (per authenticated user)
+- 📋 Add / Edit / Delete complete tasks
+- 📊 Real-time Tasks list display
 - 🌗 Dark/Light Theme Toggle
-- ✅ Role-based access control (each user sees only their own students)
 
 ---
 
@@ -19,6 +17,6 @@ EduTrack is a modern student management system built using React and Firebase. I
 - **Frontend:** React.js + Vite
 - **Backend / DB:** Firebase Firestore
 - **Auth:** Firebase Authentication
-- **Styling:** TailwindCSS (or your CSS framework)
+- **Styling:** TailwindCSS 
 - **Icons:** Lucide Icons
 
